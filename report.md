@@ -4,7 +4,7 @@
 **ORCID:** [0009-0004-7635-0741](https://orcid.org/0009-0004-7635-0741)  
 **Affiliation:** Tamba Research Academy  
 **Date:** 2026-06-11  
-**License:** CC-BY-4.0
+**License:** CC-BY-NC-ND-4.0 (commercial use requires separate written license; contact: contact@tamba-research.academy)
 
 ## Abstract
 

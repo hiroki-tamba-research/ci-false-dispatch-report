@@ -1,7 +1,7 @@
 # Self-Reproducing False Dispatch in AI-Assisted CI/CD
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PLACEHOLDER.svg)](https://doi.org/10.5281/zenodo.PLACEHOLDER)
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC_BY--NC--ND_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
 Technical report documenting a self-reproducing false-dispatch vulnerability in the `claude.yml` GitHub Actions workflow used by [`anthropics/claude-code`](https://github.com/anthropics/claude-code).
 
@@ -29,4 +29,8 @@ This deposit establishes a DOI-timestamped record before any silent remediation 
 
 ## License
 
-This work is licensed under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).
+This work is licensed under [CC-BY-NC-ND-4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+
+For commercial use, derivative works, integration into commercial products, or inclusion in training datasets, a separate written license is required. Contact: contact@tamba-research.academy
+
+This work is reserved against TDM per EU DSM Directive Article 4(3). See `.well-known/tdmrep.json`.
