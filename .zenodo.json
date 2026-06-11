@@ -1,0 +1,60 @@
+{
+  "title": "Self-Reproducing False Dispatch in AI-Assisted CI/CD: A Case Study of Substring-Match Trigger Design",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "description": "Documents a self-reproducing false-dispatch vulnerability in the claude.yml GitHub Actions workflow (anthropics/claude-code). The workflow trigger uses contains(body, '@claude'), a case-insensitive substring match that fires on quoted text, code blocks, and unrelated handles. The bug report itself is a reproduction case. Establishes a DOI-timestamped record before any silent remediation, and cross-references the author's EU AI Act Article 6 consultation submission on transparency obligations for AI-integrated infrastructure.",
+  "creators": [
+    {
+      "name": "Tamba, Hiroki",
+      "orcid": "0009-0004-7635-0741",
+      "affiliation": "Tamba Research Academy"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "CI/CD governance",
+    "AI tool integration",
+    "GitHub Actions",
+    "false dispatch",
+    "substring match",
+    "self-reproduction",
+    "silent remediation",
+    "EU AI Act",
+    "transparency",
+    "AI governance"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/anthropics/claude-code/issues/66773",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.20605168",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.20609109",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.20612989",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.20581782",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/hiroki-tamba-research/model-routing-transparency",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Filed as GitHub issue #66773 on 2026-06-10. Self-reproduction confirmed: the issue body itself triggered the workflow (run 27249209607). Issue #66856 references #66773 as duplicate, confirming canonical status. All referenced GitHub Actions runs, issue threads, and workflow files are publicly accessible as of the deposit date."
+}
